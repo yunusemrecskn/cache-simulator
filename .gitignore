@@ -1,0 +1,27 @@
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code (ayarlari paylasiyoruz, gerisini degil)
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Isletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Uretilen ciktilar
+*.log
+out/
+export/
